@@ -23,6 +23,7 @@ You paste the finished text into the extension once. Then you click into a text 
 - [Development](#development)
 - [Troubleshooting](#troubleshooting)
 - [Known limitations](#known-limitations)
+- [License](#license)
 
 ---
 
@@ -267,6 +268,7 @@ human-typer/
 ├── popup.js         Popup logic: load/save settings, word count and time estimate,
 │                    clipboard paste, start button
 ├── icons/           16, 48 and 128 px toolbar and store icons
+├── LICENSE          MIT License
 └── README.md
 ```
 
@@ -327,3 +329,9 @@ There's nothing to build. Edit the files and reload.
 - Only one typing job runs per frame at a time.
 - Typos are based on a QWERTY layout and only affect the letters a–z.
 - Fields inside **closed** shadow roots, and editors that draw their own text (some canvas-based editors such as Google Docs), may not work.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).
