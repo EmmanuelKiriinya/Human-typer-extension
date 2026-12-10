@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Human Typer",
+  "version": "1.0.0",
+  "description": "Types your text into any text box character by character, at a human pace.",
+  "permissions": ["storage", "scripting", "activeTab", "clipboardRead"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Human Typer",
+    "default_icon": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "commands": {
+    "type-saved-text": {
+      "suggested_key": { "default": "Alt+Shift+Y", "mac": "Alt+Shift+Y" },
+      "description": "Type the saved text into the focused text box"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "all_frames": true,
+      "match_about_blank": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
